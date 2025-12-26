@@ -1,28 +1,72 @@
-# 🚀 Portfolio Backend | NestJS + Prisma + Supabase
+# Portfolio Backend API
 
-Bienvenue sur l'API de mon portfolio. C'est un backend **lightweight**, robuste et performant, conçu pour centraliser et servir les données de mes projets, compétences et expériences.
+## 🇬🇧 Overview
 
----
+A lightweight, secure, and scalable **REST API** built with **NestJS** to manage personal portfolio data.  
+This backend powers a personal portfolio by exposing structured and well-documented endpoints for projects, experiences, skills, and academic background.
 
-## 🛠 Tech Stack
-
-* **Framework :** [NestJS](https://nestjs.com/) (Node.js) - Architecture modulaire et scalable.
-* **ORM :** [Prisma v7](https://www.prisma.io/) - Typage statique et requêtes sécurisées.
-* **Database :** [PostgreSQL](https://www.postgresql.org/) hébergé sur [Supabase](https://supabase.com/).
-* **Langage :** TypeScript.
-
-## 🏗 Architecture & Connexion
-
-Le projet utilise **Prisma v7** configuré avec un `driver adapter` (`@prisma/adapter-pg`). Cette configuration permet :
-- Une gestion optimisée du pool de connexions via `pg`.
-- Une meilleure résilience sur des environnements cloud/serverless.
-- Un typage complet de la base de données généré automatiquement.
+Designed with **clean architecture**, **security best practices**, and **production readiness** in mind.
 
 ---
 
-## 🚀 Installation & Lancement
+## 🇫🇷 Présentation
 
-### 1. Cloner le projet
+Une **API REST légère, sécurisée et scalable** développée avec **NestJS**, destinée à gérer les données d’un portfolio personnel.  
+Elle fournit des endpoints clairs et documentés pour les projets, expériences, compétences et cursus académique.
+
+Pensée avec une **architecture propre**, des **bonnes pratiques de sécurité** et prête pour la **mise en production**.
+
+---
+
+## 🚀 Features / Fonctionnalités
+
+- CRUD complet :
+  - Projets
+  - Expériences professionnelles
+  - Compétences
+  - Cursus académique
+- API REST
+- Pagination des données
+- Authentification avec JWT
+- Validation des données via DTO
+- Hashage sécurisé des mots de passe
+- CORS activé
+- Logs applicatifs
+- Documentation automatique avec Swagger
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend
+- **NestJS**
+- **Node.js**
+
+### Database
+- **PostgreSQL**
+
+### ORM
+- **Prisma**
+
+### Security
+- JWT Authentication
+- Password hashing
+- DTO validation
+- CORS
+
+---
+
+## 📁 Project Structure
+
 ```bash
-git clone [https://github.com/ton-pseudo/portfolio-backend.git](https://github.com/ton-pseudo/portfolio-backend.git)
-cd portfolio-backend
+src/
+├── auth/
+├── projects/
+├── experiences/
+├── skills/
+├── cursus/
+├── common/
+│   ├── guards/
+│   └── filters/
+├── prisma/
+└── main.ts
