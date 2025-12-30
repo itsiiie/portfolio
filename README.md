@@ -70,3 +70,10 @@ src/
 │   └── filters/
 ├── prisma/
 └── main.ts
+
+## Environment variables
+
+Create a `.env` file based on `.env.example`:
+
+```bash
+cp .env.example .env
